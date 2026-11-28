@@ -1,0 +1,61 @@
+* {
+   margin: 100; 
+   padding: 200;
+   box-sizing: border-box;
+}
+h1 {
+    color: rgb(0, 139, 132);
+}
+/* 3. ID Selector (#)
+   Selects an element with a specific ID */
+#heading {
+    background-color: lightblue;
+    padding: 15px;
+    border: 2px solid rgb(78, 78, 134);
+}
+
+/* 4. Class Selector (.)
+   Selects all elements belonging to a class */
+.demo {
+    color: green;
+    font-weight: bold;
+    background-color: lightgreen;
+    padding: 8px;
+}
+
+/* 5. Grouping Selector (,)
+   Applies the same styles to multiple selectors */
+h3, button, a {
+    font-family: Arial;
+    color: purple;
+}
+
+/* 6. Descendant Selector (Space)
+   Selects all p elements inside div at any depth */
+.container p {
+    color: red;
+    background-color: lightyellow;
+    padding: 8px;
+}
+
+/* 7. Child Selector (>)
+   Selects only direct p children of div */
+.container > p {
+    color: blue;
+    font-weight: bold;
+}
+
+/* 8. Adjacent Sibling Selector (+)
+   Selects only the first p immediately after h3 */
+h3 + p {
+    color: red;
+    font-weight: bold;
+}
+
+/* 9. General Sibling Selector (~)
+   Selects all p siblings following h3 */
+h3 ~ p {
+    background-color: lightgoldenrodyellow;
+}
+
+

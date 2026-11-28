@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            background-color: #fff3e0;
+            font-size: 20px;
+        }
+        h1 {
+            color: darkorange;
+        }
+        fieldset {
+            background-color: #ffe0b2;
+            border: 2px solid orange;
+        }
+        legend {
+            color: #e65100;
+        }
+        input, select, textarea {
+            padding: 5px;
+            border: 1px solid orange;
+        }
+        input[type="submit"] {
+            background-color: darkorange;
+            color: white;
+        }
+        input[type="reset"] {
+            background-color: #ffb74d;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Registration Form</h1>
+
+<form>
+<fieldset>
+<legend>Personal Information</legend>
+
+Student name:
+<input type="text" placeholder="Enter your name">
+<br><br>
+
+Email:
+<input type="email" placeholder="Enter email">
+<br><br>
+
+Password:
+<input type="password" placeholder="Enter password">
+</fieldset>
+
+<br>
+
+Age:
+<input type="number" placeholder="Enter Age">
+<br><br>
+
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<br><br>
+
+Skills:
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JavaScript
+<br><br>
+
+Department:
+<select>
+<option>Select Department</option>
+<option>CSE</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>MECH</option>
+</select>
+<br><br>
+
+Select a Course:
+<input type="text" list="courses">
+<datalist id="courses">
+<option value="HTML">
+<option value="CSS">
+<option value="JavaScript">
+</datalist>
+<br><br>
+
+Date of Birth:
+<input type="date">
+<br><br>
+
+Address:
+<textarea rows="5" cols="40"
+placeholder="Enter your address"></textarea>
+<br><br>
+
+Upload Photo:
+<input type="file" accept="image/*">
+<br><br>
+
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+
+</form>
+</body>
+</html>
